@@ -1,6 +1,6 @@
 ---
 title: "Ask Your Coding Agent What It Decided on Its Own"
-date: "2027-01-02"
+date: "2026-12-26"
 slug: "ask-your-coding-agent-what-it-decided"
 excerpt: "Before merging, I'd ask the agent for a list of what it settled on its own, with the other options it had and how to undo each choice."
 thumbnail: "/images/ask-your-coding-agent-what-it-decided-thumbnail.webp"
